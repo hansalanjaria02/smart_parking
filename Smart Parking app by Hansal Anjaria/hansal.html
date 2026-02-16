@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Parking | Admin</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+/* ===== Card ===== */
+
+.login-container{
+    width:380px;
+    padding:45px 35px;
+    border-radius:18px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+    color:white;
+    text-align:center;
+}
+
+/* Logo */
+
+.logo{
+    width:70px;
+    margin-bottom:15px;
+}
+
+h2{
+    margin-bottom:30px;
+    font-weight:600;
+}
+
+/* ===== Floating Input ===== */
+
+.input-group{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border-radius:8px;
+    border:1px solid rgba(255,255,255,0.2);
+    background:transparent;
+    color:white;
+    font-size:14px;
+    outline:none;
+}
+
+.input-group label{
+    position:absolute;
+    left:15px;
+    top:14px;
+    color:#ddd;
+    font-size:14px;
+    pointer-events:none;
+    transition:0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label{
+    top:-8px;
+    left:12px;
+    font-size:12px;
+    background:#2a5298;
+    padding:0 5px;
+    border-radius:5px;
+}
+
+/* ===== Button ===== */
+
+.login-btn{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    color:#2a5298;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f1f1f1;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== Links ===== */
+
+.bottom-links{
+    margin-top:18px;
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+}
+
+.bottom-links a{
+    color:#ddd;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.bottom-links a:hover{
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+    
+    <img src="photo.jpeg" class="logo">
+    
+
+    <div class="input-group" style="margin-top: 20px;">
+        <input type="email" required placeholder=" ">
+        <label>Email</label>
+    </div>
+
+    <div class="input-group">
+        <input type="password" required placeholder=" ">
+        <label>Password</label>
+    </div>
+
+    <button class="login-btn">Login</button>
+
+    <div class="bottom-links">
+        <a href="#">Sign Up</a>
+        <a href="#">Forgot Password?</a>
+    </div>
+
+</div>
+
+</body>
+</html>

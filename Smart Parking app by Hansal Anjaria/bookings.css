@@ -1,0 +1,250 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #eaf7f1;
+  
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar{
+  width:190px;
+  background:rgb(132, 202, 104);
+  padding:20px;
+  color:white;
+}
+
+.sidebar h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#38bdf8;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:12px;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+
+.sidebar a:hover{
+  background-color: #5a6dae;
+}
+
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 30px;
+  background:#eaf7f1;
+  color: white;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.main h1{
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  margin-top:10px;
+}
+
+/* Form */
+.form-box {
+  background: #f8fafc;
+  padding: 20px;
+  margin-bottom: 30px;
+  margin-top: 40px;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+input, select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+   font-family: 'Times New Roman', Times, serif;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background:#2563EB;
+  border: none;
+  color:white;
+  font-weight:bold;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f8fafc;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+}
+
+th {
+  color: #00bfff;
+}
+
+.booked {
+  background:#2563EB;
+  border:none;
+  padding:6px 12px;
+  color:white;
+  border-radius:5px;
+
+}
+
+.completed {
+  background:#2563EB;
+  border:none;
+  padding:6px 12px;
+  color:white;
+  border-radius:5px;
+}
+
+.delete{
+  background:#2563EB;
+  border:none;
+  padding:6px 12px;
+  border-radius:5px;
+  color:white;
+  cursor:pointer;
+}
+
+.logo{
+    width:70px;
+    display:block;
+    margin:0 auto 4px auto;   /* center only logo */
+}
+
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+/* ===== Profile section ===== */
+.profile{
+    position:relative;
+    display: inline-block;
+}
+
+.profile-img{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    cursor:pointer;
+    margin-top: 9px;
+    margin-right: 5px;
+}
+
+/* Dropdown menu */
+.profile-menu{
+    position:absolute;
+    top:60px;      /* profile icon ke niche */
+    right:0;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+    width:170px;
+    display:none;
+    z-index:1000;   /* cards ke upar aayega */
+}
+
+.profile-menu a{
+    display:block;
+    padding:10px 14px;
+    text-decoration:none;
+    color:#111;
+    font-size:14px;
+}
+
+.profile-menu a:hover{
+    background:#f1f5f9;
+}
+
+/* show menu */
+.profile-menu.show{
+    display:block;
+}
+
+.profile-box{
+    position:absolute;
+    top:75px;
+    right:0;
+    width:260px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    padding:20px;
+    display:none;
+    text-align:center;
+    z-index:1000;
+}
+
+/* top photo */
+.profile-card-img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-bottom:12px;
+    border:2px solid #1e40af;
+}
+
+/* name */
+.profile-box h3{
+    margin-bottom:10px;
+    color:#111;
+}
+
+/* details */
+.profile-box p{
+    font-size:14px;
+    margin:5px 0;
+    color:#333;
+}
+
+/* logout button */
+.logout-btn{
+    display:block;
+    margin-top:15px;
+    background:#1e40af;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.logout-btn:hover{
+    background:#0f2f80;
+}

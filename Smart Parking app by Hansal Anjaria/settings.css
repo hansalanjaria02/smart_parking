@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Body */
+body{
+    background:#eaf7f1;
+}
+
+/* Layout */
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background-color: rgb(89, 168, 58);
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;   /* menu left */
+    
+}
+
+/* Logo */
+.logo{
+    width:70px;
+    display:block;
+    margin:0 auto 4px auto;   /* center only logo */
+}
+
+/* Sidebar links */
+.sidebar a{
+    display:block;
+    width:100%;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:6px;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+/* Hover */
+.sidebar a:hover{
+    background:#5a6dae
+}
+
+/* Main area */
+.main{
+    flex:1;
+    padding:25px;
+    background:#eaf7f1;
+    color: white;
+}
+
+/* Heading */
+.main h1{
+    color:#111;
+    margin-bottom:30px;
+}
+
+/* Settings Glass Card */
+.settings-card{
+  width:100%;
+  margin-top: 40px;
+  background:#f8fafc;
+  padding:30px;
+  border-radius:15px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Inputs */
+.settings-card label{
+  display:block;
+  margin:12px 0 5px;
+  color:black;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.settings-card input{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+  background:white;
+  font-size:15px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Two columns */
+.row{
+  display:flex;
+  gap:15px;
+}
+
+.row div{
+  width:50%;
+}
+
+/* Button */
+button{
+  width:10%;
+  padding:14px;
+  margin-top:20px;
+  background:#2563EB;
+  color:white;
+  font-weight: bold;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover{
+  background:#1a5fe0;
+}
+
+.logo{
+    width:70px;
+    display:block;
+    margin:0 auto 4px auto;   /* center only logo */
+}
+
